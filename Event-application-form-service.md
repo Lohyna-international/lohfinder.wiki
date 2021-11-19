@@ -1,7 +1,7 @@
 ## Microservice architecture
 ![image](https://user-images.githubusercontent.com/37078272/142635905-2675338b-2aae-4d3f-ace7-b1f111d42566.png)
 
-PubSub is a local manager of topics that triggers required commands/queries. These data operations work with the same MongoDB and stores information about event application forms. SOLID complience is guaranteed.
+PubSub is a local manager of topics that triggers required commands/queries. These data operations work with the same MongoDB and stores information about event application forms. SOLID complience is guaranteed. I tried to design a grasp compliant microservice.  So all my classes will have low coupling and high cohesion. That’s why I have separate layer for communication with other services (controller) that consist of smaller classes, separate information experts (queries in diagram) and creators (commands in diagram)
 
 ## Topics
 ### Subscribed topics
