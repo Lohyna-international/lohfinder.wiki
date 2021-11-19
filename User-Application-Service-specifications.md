@@ -48,4 +48,5 @@ This service is responsible for storing acceptances and rejections of organizers
 
 
 **Created by Nikita Zhavoronkov**
+
 **Last updated: Oct 26, 2021 by Oleg Andrus1 min read**
