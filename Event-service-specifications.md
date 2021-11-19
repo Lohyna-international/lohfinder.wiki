@@ -6,7 +6,7 @@ Also information about categories (or tags) will be stored here, as well as meth
 ## Architecture
 
 ![image](https://user-images.githubusercontent.com/37078272/142634967-dd76f2de-4b73-458b-bc10-6218a97ec978.png)
-
+In architecture we will follow SOLID principles, meaning dividing our module into independent parts. Each will have it's own field of responsibility, providing some API for other blocks and modules
 ## API
 * CreateEvent(organizer, date, title, etc) returns id
 
