@@ -37,7 +37,9 @@ PubSub is a local manager of topics that triggers required commands/queries. The
 
 * An organizer edits a form and saves a new form. The microservice saves the new form and when a new volunteer applies to an event they will work with the updated form.
 
+## SOLID/GRASP compliance
 
+I tried to design a grasp compliant microservice.  So all my classes will have low coupling and high cohesion. That’s why I have separate layer for communication with other services (controller) that consist of smaller classes, separate information experts (queries in diagram) and creators (commands in diagram)
 
 **Created by Roman Levkovych**
 
