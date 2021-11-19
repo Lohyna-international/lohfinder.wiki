@@ -1,7 +1,7 @@
 ## Microservice architecture
 ![image](https://user-images.githubusercontent.com/37078272/142635905-2675338b-2aae-4d3f-ace7-b1f111d42566.png)
 
-PubSub is a local manager of topics that triggers required commands/queries. These data operations work with the same MongoDB and stores information about event application forms.
+PubSub is a local manager of topics that triggers required commands/queries. These data operations work with the same MongoDB and stores information about event application forms. SOLID complience is guaranteed.
 
 ## Topics
 ### Subscribed topics
@@ -36,3 +36,9 @@ PubSub is a local manager of topics that triggers required commands/queries. The
 * An organizer creates an event. After filling an info about an event, the user proceeds to application form and creates a custom form for volunteer to apply.
 
 * An organizer edits a form and saves a new form. The microservice saves the new form and when a new volunteer applies to an event they will work with the updated form.
+
+
+
+**Created by Roman Levkovych**
+
+**Last updated: Oct 27, 20211 min read**
